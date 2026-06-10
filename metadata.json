@@ -1,0 +1,6 @@
+{
+  "name": "Nexus Web3",
+  "description": "Futuristic digital gaming ecosystem & web3 launcher featuring interactive mini-games, collectibles marketplace, developer analytics, and persistent player profiles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
